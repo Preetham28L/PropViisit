@@ -39,8 +39,7 @@ PropVisit aims to simplify this experience by providing a centralized platform f
 
 > Update this section with the exact technologies used in the project.
 
-- **Frontend:** [Add framework]
-- **Styling:** [Add CSS framework or styling technology]
+- **Frontend:** HTML,CSS
 - **Deployment:** Vercel
 - **Version Control:** Git & GitHub
 
